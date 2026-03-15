@@ -1,0 +1,13 @@
+body {
+font-family: Arial, sans-serif;
+color: slategray;
+background-color: burlywood;
+}
+
+li {
+display: flex;
+justify-content: space-between;
+padding: 8px;
+border-bottom: 1px solid brown
+
+}

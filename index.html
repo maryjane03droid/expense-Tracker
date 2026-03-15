@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Expense Tracker</title>
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-blue-100 min-h-screen flex justify-center items-center">
+
+<div class="bg-white shadow-lg rounded-lg p-6 w-96">
+
+<h1 class="text-2xl font-bold mb-4 text-center">Expense Tracker</h1>
+
+<input id="description" type="text" placeholder="Description"
+class="border p-2 w-full mb-2">
+
+<input id="amount" type="number" placeholder="Amount"
+class="border p-2 w-full mb-2">
+
+<input id="category" type="text" placeholder="Category"
+class="border p-2 w-full mb-2">
+
+<button id="addBtn"
+class="bg-blue-500 text-white w-full p-2 rounded">
+Add Expense
+</button>
+
+<select id="filter" class="border p-2 w-full mt-3">
+<option value="all">All Categories</option>
+</select>
+
+<ul id="expenseList" class="mt-4"></ul>
+
+<h2 class="mt-4 font-bold">
+Total: $<span id="total">0</span>
+</h2>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
